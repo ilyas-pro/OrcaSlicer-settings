@@ -1,6 +1,6 @@
 # Настройки для OrcaSlicer 2.3.1
 
-## Импорт настроек принтера
+## Импорт настроек принтера Flying Bear Ghost 5
 Добавить json-конфиг через меню `File -> Import -> Import configs`
 Скачать текстуру стола принтера `FlyingBear-Ghost5-BedTexture.svg`
 
